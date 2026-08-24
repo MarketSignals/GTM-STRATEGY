@@ -71,23 +71,6 @@ National Institute of Food Technology Entrepreneurship and Management (NIFTEM), 
 
 **Role:** Brand Manager — Project Simulation
 
-## 🛠️ Repository Structure
-
-```text
-premium-instant-coffee-gtm/
-├── README.md
-├── 01-market-research/
-├── 02-consumer-research/
-├── 03-product-strategy/
-├── 04-financial-model/
-├── 05-marketing-strategy/
-├── 06-launch-plan/
-├── 07-dashboard/
-├── 08-references/
-├── assets/
-│   └── images/
-└── .gitignore
-```
 
 ## ⚠️ Assumptions & Limitations
 
