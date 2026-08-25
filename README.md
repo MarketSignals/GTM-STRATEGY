@@ -36,7 +36,7 @@ This repository presents a complete **Go-To-Market (GTM) strategy for launching 
 
 > **Note:** Financial figures are project assumptions/projections for an academic/business simulation, not audited forecasts.
 
-## 🧭 Repository Navigation
+## 🧭 Navigation
 
 | Section | What it covers |
 |---|---|
